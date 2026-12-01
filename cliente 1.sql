@@ -1,0 +1,4 @@
+SELECT *
+FROM pedido
+INNER JOIN produto
+ON pedido.id_produto = produto.id;
